@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: nunchi-chat-relay
+    name: hypermes-chat-relay
     runtime: node
     rootDir: relay
     buildCommand: npm install

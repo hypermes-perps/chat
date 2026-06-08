@@ -58,7 +58,7 @@ export class ChatRelay {
         stream.abort(new Error('unexpected relay peer'))
         return
       }
-      console.log('[nunchi] chat relay stream from bridge (inbound)')
+      console.log('[hypermes] chat relay stream from bridge (inbound)')
       this.attachStream(stream)
       this.onStreamReady?.()
     }, {
@@ -127,7 +127,7 @@ export class ChatRelay {
       }
     } catch (err) {
       if (this.stream === stream) {
-        console.warn('[nunchi] chat relay read ended', err)
+        console.warn('[hypermes] chat relay read ended', err)
         this.stream = null
       }
     }
@@ -140,7 +140,7 @@ export class ChatRelay {
     const line = encodeRelayLine(topic, payload)
     const ok = this.stream.send(fromString(line))
     if (!ok) {
-      console.warn('[nunchi] chat relay send buffer full')
+      console.warn('[hypermes] chat relay send buffer full')
     }
   }
 }

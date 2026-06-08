@@ -1,5 +1,5 @@
 /** Application framing over a libp2p stream (floodsub does not work on circuit relay from browsers). */
-export const CHAT_RELAY_PROTOCOL = '/nunchi-trade/chat-relay/1.0.0'
+export const CHAT_RELAY_PROTOCOL = '/hypermes-perps/chat-relay/1.0.0'
 
 export function encodeRelayLine (topic, payload) {
   return JSON.stringify({ topic, payload }) + '\n'

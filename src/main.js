@@ -27,19 +27,19 @@ import {
 
 const $ = (id) => document.getElementById(id)
 
-function runNunchiDebug () {
+function runHypermesDebug () {
   if (!node || !identity) {
-    const msg = 'Join the chat room first (enter seed phrase), then run __nunchiChatDebug() again.'
-    console.warn('[nunchi]', msg)
+    const msg = 'Join the chat room first (enter seed phrase), then run __hypermesChatDebug() again.'
+    console.warn('[hypermes]', msg)
     return { error: msg }
   }
   const debug = getPubsubDebug(node)
   const room = getRoomOccupancy(identity.peerId.toString())
-  console.log('[nunchi] debug', { ...debug, room })
+  console.log('[hypermes] debug', { ...debug, room })
   return { ...debug, room }
 }
 
-window.__nunchiChatDebug = runNunchiDebug
+window.__hypermesChatDebug = runHypermesDebug
 
 const identityScreen = $('identity-screen')
 const chatScreen = $('chat-screen')

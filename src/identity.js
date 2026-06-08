@@ -8,7 +8,7 @@ import { generateKeyPairFromSeed, publicKeyFromRaw } from '@libp2p/crypto/keys'
 import { peerIdFromPrivateKey } from '@libp2p/peer-id'
 import { fromString, toString } from 'uint8arrays'
 
-const MNEMONIC_STORAGE_KEY = 'nunchi-chat-mnemonic'
+const MNEMONIC_STORAGE_KEY = 'hypermes-chat-mnemonic'
 
 export function generateMnemonicPhrase () {
   return generateMnemonic(wordlist, 128)

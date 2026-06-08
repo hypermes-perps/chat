@@ -1,5 +1,5 @@
 {
-  "name": "nunchi-chat-relay",
+  "name": "hypermes-chat-relay",
   "private": true,
   "type": "module",
   "dependencies": {

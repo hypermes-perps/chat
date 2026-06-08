@@ -1,8 +1,8 @@
 /** Shared chat topic — everyone subscribed is in the same room. */
-export const CHAT_TOPIC = 'nunchi-trade.chat.v1'
+export const CHAT_TOPIC = 'hypermes-perps.chat.v1'
 
 /** Presence heartbeats for room occupancy. */
-export const PRESENCE_TOPIC = 'nunchi-trade.chat.presence.v1'
+export const PRESENCE_TOPIC = 'hypermes-perps.chat.presence.v1'
 
 /** How long since last heartbeat counts someone as "in the room". */
 export const PRESENCE_TTL_MS = 45_000

@@ -1,5 +1,5 @@
 {
-  "name": "nunchi-chat-bridge",
+  "name": "hypermes-chat-bridge",
   "private": true,
   "type": "module",
   "dependencies": {

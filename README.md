@@ -1,14 +1,14 @@
-# Nunchi Chat
+# Hypermes Chat
 
 Decentralized browser chat over [libp2p](https://libp2p.io/). Everyone who opens the app joins the same room. Identity is a **12-word BIP39 seed phrase**; every message is **cryptographically signed** with the Ed25519 key derived from that phrase.
 
-Live site: **https://nunchi-trade.github.io/chat/**
+Live site: **https://hypermes-perps.github.io/chat/**
 
 ## How it works
 
 1. **Identity** — A BIP39 mnemonic derives an Ed25519 libp2p keypair and peer ID.
 2. **Network** — Browsers dial a **Kubo (IPFS)** node over WebSocket as a circuit relay, discover peers via gossipsub, then connect over WebRTC.
-3. **Room** — All clients use gossipsub topic `nunchi-trade.chat.v1`.
+3. **Room** — All clients use gossipsub topic `hypermes-perps.chat.v1`.
 4. **Messages** — Signed locally; other clients verify before showing as trusted.
 
 ## Relay on this machine (Kubo)

@@ -168,10 +168,10 @@ async function connectChatRelay (node) {
   try {
     await chatRelay.waitForStream({ timeoutMs: 45_000 })
     relayConnectError = null
-    console.log('[nunchi] chat relay stream open')
+    console.log('[hypermes] chat relay stream open')
   } catch (err) {
     relayConnectError = err instanceof Error ? err.message : String(err)
-    console.warn('[nunchi] chat relay stream failed', err)
+    console.warn('[hypermes] chat relay stream failed', err)
     void retryChatRelay(node)
   }
 }
@@ -191,7 +191,7 @@ async function retryChatRelay (node) {
     try {
       await chatRelay.waitForStream({ timeoutMs: 15_000 })
       relayConnectError = null
-      console.log('[nunchi] chat relay stream open (retry)')
+      console.log('[hypermes] chat relay stream open (retry)')
       return
     } catch (err) {
       relayConnectError = err instanceof Error ? err.message : String(err)
@@ -271,7 +271,7 @@ export function stopPresenceLoop () {
 function publishViaRelay (topic, data) {
   if (!chatRelay?.connected) {
     console.warn(
-      `[nunchi] cannot publish on ${topic} — relay stream not open`,
+      `[hypermes] cannot publish on ${topic} — relay stream not open`,
       getPubsubDebug()
     )
     throw new Error('Chat relay not connected')
@@ -299,7 +299,7 @@ export function getPubsubDebug (node) {
 
 export function onPubsubMessage (_node, handler) {
   if (!chatRelay) {
-    console.warn('[nunchi] onPubsubMessage called before relay ready')
+    console.warn('[hypermes] onPubsubMessage called before relay ready')
     return
   }
   chatRelay.on(CHAT_TOPIC, (payload) => handler(CHAT_TOPIC, payload))
